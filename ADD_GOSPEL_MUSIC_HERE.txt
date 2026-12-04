@@ -1,0 +1,1 @@
+Optional: place a licensed gospel instrumental in this folder and name it music.mp3. The renderer mixes it quietly under the male narration.
